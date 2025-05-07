@@ -1,1 +1,1 @@
-Welcome to the graspp_2025_spring wiki!
+- [The Bayesian Corruption Index](https://users.ugent.be/~sastanda/BCI/BCI.html)
